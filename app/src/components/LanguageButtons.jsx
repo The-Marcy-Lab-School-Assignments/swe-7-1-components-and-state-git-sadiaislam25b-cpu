@@ -1,4 +1,4 @@
-const LANGUAGES = ['English', 'Spanish', 'Haitian Creole', 'Portuguese', 'French', 'Japanese'];
+const LANGUAGES = ['Spanish', 'Haitian Creole', 'Portuguese', 'French', 'Japanese'];
 
 const LanguageButtons = ({ language, onSelectLanguage }) => {
   return (
